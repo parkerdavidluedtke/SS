@@ -30,6 +30,14 @@ When implementing, these open-source Mac security projects are useful references
 - [fullstacksushil/mac-security-audit](https://github.com/fullstacksushil/mac-security-audit) — single-file Mac Mini / AI workstation audit script
 - [dredozubov/hazmat](https://github.com/dredozubov/hazmat) — macOS agent containment (Go + shell)
 
+## Mac scripts
+
+| Script | Purpose |
+|--------|---------|
+| `scripts/mac-firewall-audit-bind.sh` | Enable firewall; log `bound_user`, `bound_uid`, Hardware UUID, optional pasted audit text |
+
+Run on the Mac mini as your user: `sudo ./scripts/mac-firewall-audit-bind.sh` (not from `sudo su`).
+
 ## Cursor Cloud specific instructions
 
 - **No services to start** in this checkout: there are no `docker-compose` files, dev servers, databases, or workers.
